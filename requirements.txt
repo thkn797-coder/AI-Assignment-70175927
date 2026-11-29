@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+ucimlrepo
+lightgbm
+kagglehub
+torch
+sentencepiece
+sacrebleu
+datasets
+transformers
+arabic-reshaper
+python-bidi
