@@ -1,0 +1,11 @@
+Features,Model,MAE,RMSE,R2,CV RMSE,Selected
+base,Linear Regression,7.746,9.796,0.628,10.63 ± 0.48,{}
+base,Poly + Ridge,4.93,7.093,0.805,6.22 ± 0.51,"{'m__alpha': 1, 'poly__degree': 3}"
+base,Random Forest,3.792,5.528,0.881,5.29 ± 0.40,"{'max_depth': 20, 'n_estimators': 400}"
+base,Gradient Boosting,3.056,4.529,0.92,4.80 ± 0.42,"{'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 500}"
+base,MLP,4.562,6.054,0.858,5.67 ± 0.67,"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (128, 64)}"
+engineered,Linear Regression,5.295,6.562,0.833,7.06 ± 0.53,{}
+engineered,Poly + Ridge,4.075,5.776,0.871,4.86 ± 0.52,"{'m__alpha': 10, 'poly__degree': 3}"
+engineered,Random Forest,3.699,5.382,0.888,5.28 ± 0.33,"{'max_depth': None, 'n_estimators': 200}"
+engineered,Gradient Boosting,2.67,4.124,0.934,4.77 ± 0.38,"{'learning_rate': 0.1, 'max_depth': 4, 'n_estimators': 500}"
+engineered,MLP,3.854,5.352,0.889,5.14 ± 0.52,"{'m__alpha': 0.0001, 'm__hidden_layer_sizes': (128, 64)}"
