@@ -1,0 +1,4 @@
+Features,n_features,Precision (fraud),Recall (fraud),F1 (fraud),PR-AUC,ROC-AUC,Accuracy
+Structured only,153,0.9302,0.6154,0.7407,0.8127,0.965,0.9791
+Text only,20000,0.8917,0.8231,0.856,0.9159,0.9839,0.9866
+Combined,20153,0.9167,0.8462,0.88,0.9541,0.9948,0.9888
